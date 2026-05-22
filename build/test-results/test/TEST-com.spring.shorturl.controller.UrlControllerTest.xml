@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.spring.shorturl.controller.UrlControllerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-05-22T02:56:05.777Z" hostname="Chikatimallas-MacBook-Pro.local" time="0.53">
+  <properties/>
+  <testcase name="testListAll()" classname="com.spring.shorturl.controller.UrlControllerTest" time="0.069"/>
+  <testcase name="testRedirect()" classname="com.spring.shorturl.controller.UrlControllerTest" time="0.032"/>
+  <testcase name="testShortenUrl()" classname="com.spring.shorturl.controller.UrlControllerTest" time="0.065"/>
+  <system-out><![CDATA[2026-05-22T08:26:05.780+05:30  INFO 1848 --- [shorturl] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.spring.shorturl.controller.UrlControllerTest]: UrlControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-22T08:26:05.798+05:30  INFO 1848 --- [shorturl] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.spring.shorturl.ShorturlApplication for test class com.spring.shorturl.controller.UrlControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-05-22T08:26:05.810+05:30  INFO 1848 --- [shorturl] [    Test worker] c.s.s.controller.UrlControllerTest       : Starting UrlControllerTest using Java 17.0.19 with PID 1848 (started by chikatimallasravya in /Users/chikatimallasravya/Desktop/Github/short-url-service)
+2026-05-22T08:26:05.810+05:30  INFO 1848 --- [shorturl] [    Test worker] c.s.s.controller.UrlControllerTest       : No active profile set, falling back to 1 default profile: "default"
+2026-05-22T08:26:06.114+05:30  INFO 1848 --- [shorturl] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-22T08:26:06.114+05:30  INFO 1848 --- [shorturl] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-22T08:26:06.117+05:30  INFO 1848 --- [shorturl] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-05-22T08:26:06.134+05:30  INFO 1848 --- [shorturl] [    Test worker] c.s.s.controller.UrlControllerTest       : Started UrlControllerTest in 0.333 seconds (process running for 3.521)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
