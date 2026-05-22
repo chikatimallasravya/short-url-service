@@ -1,0 +1,40 @@
+{
+	"info": {
+		"_postman_id": "f10dd67d-b29d-408f-9130-208f77aa1033",
+		"name": "newman",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41866409"
+	},
+	"item": [
+		{
+			"name": "shortUrl",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"longUrl\": \"https://www.google.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/url/shorten",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"url",
+						"shorten"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
